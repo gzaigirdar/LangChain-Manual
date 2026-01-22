@@ -1,0 +1,18 @@
+
+Text Loader:
+Load documents and text and creates an object with meta data and content.
+module: langchain_community.document_lodaers 
+types of Loader in that module:
+TextLoader
+PDFLoader
+
+
+Text splitter: 
+breaks down text from a document in to chunks.
+types of splitter:
+RecursiveCharacterTextSplitter:
+splits text into segments(sentences -> words -> characters) then trunicate to Chunk_size or less.
+Chunk_size = number of characters in each chunks
+chunk_overlap =  off how many characters overlap from one chunk to next one
+import statement:
+from langchain.text_splitter import RecursiveCharacterTextSplitter
